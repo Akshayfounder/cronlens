@@ -6,7 +6,7 @@ One file, no dependencies. Python 3.9 or newer, because it uses the standard
 library's `zoneinfo` for real timezone rules rather than a fixed offset.
 
 **Discipline: Sprint** (300 lines, standard library only), Code Olympics Winter
-Championship 2026.
+Championship 2026. A 33-second demo, recorded from real runs: https://vimeo.com/1256935446
 
 ## Why this exists
 
